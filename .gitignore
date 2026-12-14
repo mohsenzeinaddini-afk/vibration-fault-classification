@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Data and models (not included in repo)
+data/
+*.csv
+*.joblib
+*.pkl
+*.parquet
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
